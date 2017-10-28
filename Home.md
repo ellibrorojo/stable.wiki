@@ -33,3 +33,8 @@ Descripción de los ficheros:
 · pexels-photo-257385.jpeg
 
     Es la imagen que describe el dataset principal. Obtenida de pexels.com.
+
+
+· Respuestas.pdf
+
+    Es el pdf con las respuestas a las 10 preguntas del enunciado.
