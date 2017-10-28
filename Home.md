@@ -16,5 +16,6 @@ Descripción de los ficheros:
 
 · Ficheros .png
     Son el output que obtenemos de la extracción de Tweets. Su nombre refiere a la película buscada.
+
 · pexels-photo-257385.jpeg
     Es la imagen que describe el dataset principal. Obtenida de pexels.com.
